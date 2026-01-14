@@ -6,8 +6,8 @@ https://hub.docker.com/_/adminer
 
 Ejecutar ls siguientes comandos para iniciar los servicios de Docker
 ---------------
-docker run --rm --name mysql -e MYSQL_ROOT_PASSWORD=root -d -p 3306:3306 mysql
-docker run --rm --name adminer -d -p 8080:8080 adminer
+docker run --rm --name mysql -e MYSQL_ROOT_PASSWORD=ajua -d -p 3306:3306 mysql
+docker run --name adminer -p 8080:8080 --link mysql:db -d adminer
 
 Ingresar via shell al contenedor mysql para ver la ip generada
 ---------------
@@ -87,4 +87,4 @@ select * from telefonos;
 ////// Java
 
 driver - com.mysql.jdbc.Driver
-url - jdbc:mysql://localhost:3306/nombre_basedatos
+url - jdbc:mysql://localhost:3306/modulo59

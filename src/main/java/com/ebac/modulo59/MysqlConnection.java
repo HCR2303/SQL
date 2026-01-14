@@ -7,6 +7,8 @@ import java.sql.SQLException;
 public class MysqlConnection {
 
     public MysqlConnection() {
+        // Con la configuración actual del proyecto no se requiere la especificación del Driver
+        // Class.forName("com.mysql.jdbc.Driver");
     }
 
     public Connection getConnection(String url, String user, String password) throws SQLException {
