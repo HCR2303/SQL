@@ -1,57 +1,54 @@
-package com.ebac.modulo59.model;
+package com.ebac.modulo60MySQL.model;
 
-import com.ebac.modulo59.dto.Direccion;
-import com.ebac.modulo59.dto.Usuario;
+import com.ebac.modulo60MySQL.dto.Telefono;
 import jakarta.persistence.EntityManager;
 import jakarta.persistence.EntityTransaction;
 
-public class DireccionModel {
+public class TelefonoModel {
     private final EntityManager entityManager;
 
-    public DireccionModel(EntityManager entityManager) {
+    public TelefonoModel(EntityManager entityManager) {
         this.entityManager = entityManager;
     }
 
-    public void save(Direccion direccion){
+    public void save(Telefono telefono){
         EntityTransaction transaction= entityManager.getTransaction();
 
         try {
             transaction.begin();
-            entityManager.persist(direccion);//persist es un comando para modificar datos
-            System.out.println("Dirección añadida con éxito");
+            entityManager.persist(telefono);//persist es un comando para modificar datos
             transaction.commit();
         }catch (Exception e){
             transaction.rollback();
         }
     }
 
-    public void update(Direccion direccion){
+    public void update(Telefono telefono){
         EntityTransaction transaction= entityManager.getTransaction();
 
         try {
             transaction.begin();
-            entityManager.merge(direccion);//merge es un comando que compara y actualiza
-            System.out.println("Dirección actualizada con éxito");
+            entityManager.merge(telefono);//merge es un comando que compara y actualiza
             transaction.commit();
         }catch (Exception e){
             transaction.rollback();
         }
     }
 
-    public Direccion getById(int id){
-        return entityManager.find(Direccion.class,id);
+    public Telefono getById(int id){
+        return entityManager.find(Telefono.class,id);
     }
 
-    public void delete(Direccion direccion){
+    public void delete(Telefono telefono){
         EntityTransaction transaction= entityManager.getTransaction();
 
         try {
             transaction.begin();
-            entityManager.remove(direccion);//remove es un comando que borra un elemento
-            System.out.println("Dirección eliminada con éxito");
+            entityManager.remove(telefono);//remove es un comando que borra un elemento
             transaction.commit();
         }catch (Exception e){
             transaction.rollback();
         }
     }
+
 }

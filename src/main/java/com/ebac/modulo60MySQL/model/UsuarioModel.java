@@ -1,6 +1,6 @@
-package com.ebac.modulo59.model;
+package com.ebac.modulo60MySQL.model;
 
-import com.ebac.modulo59.dto.Usuario;
+import com.ebac.modulo60MySQL.dto.Usuario;
 import jakarta.persistence.EntityManager;
 import jakarta.persistence.EntityTransaction;
 

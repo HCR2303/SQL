@@ -1,4 +1,4 @@
-package com.ebac.modulo59.dto;
+package com.ebac.modulo60MySQL.dto;
 
 import jakarta.persistence.*;
 

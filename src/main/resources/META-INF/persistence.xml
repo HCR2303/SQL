@@ -6,9 +6,9 @@
     <persistence-unit name="conectionMySQL">
 
         <provider>org.hibernate.jpa.HibernatePersistenceProvider</provider>
-        <class>com.ebac.modulo59.dto.Usuario</class>
-        <class>com.ebac.modulo59.dto.Direccion</class>
-        <class>com.ebac.modulo59.dto.Telefono</class>
+        <class>com.ebac.modulo60MySQL.dto.Usuario</class>
+        <class>com.ebac.modulo60MySQL.dto.Direccion</class>
+        <class>com.ebac.modulo60MySQL.dto.Telefono</class>
         <properties>
             <property name="jakarta.persistence.jdbc.url" value="jdbc:mysql://localhost:3306/modulo59"/>
             <property name="jakarta.persistence.jdbc.user" value="root"/>

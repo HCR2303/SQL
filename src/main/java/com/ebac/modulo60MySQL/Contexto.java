@@ -1,11 +1,11 @@
-package com.ebac.modulo59;
+package com.ebac.modulo60MySQL;
 
-import com.ebac.modulo59.dto.Direccion;
-import com.ebac.modulo59.dto.Telefono;
-import com.ebac.modulo59.dto.Usuario;
-import com.ebac.modulo59.model.DireccionModel;
-import com.ebac.modulo59.model.TelefonoModel;
-import com.ebac.modulo59.model.UsuarioModel;
+import com.ebac.modulo60MySQL.dto.Direccion;
+import com.ebac.modulo60MySQL.dto.Telefono;
+import com.ebac.modulo60MySQL.dto.Usuario;
+import com.ebac.modulo60MySQL.model.DireccionModel;
+import com.ebac.modulo60MySQL.model.TelefonoModel;
+import com.ebac.modulo60MySQL.model.UsuarioModel;
 import jakarta.persistence.EntityManager;
 import jakarta.persistence.EntityManagerFactory;
 import jakarta.persistence.Persistence;
@@ -14,7 +14,6 @@ import jakarta.persistence.criteria.CriteriaBuilder;
 import jakarta.persistence.criteria.CriteriaQuery;
 import jakarta.persistence.criteria.Root;
 
-import java.lang.invoke.TypeDescriptor;
 import java.sql.SQLException;
 import java.util.List;
 
